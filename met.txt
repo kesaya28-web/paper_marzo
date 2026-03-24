@@ -1,6 +1,9 @@
 se realizarán diagramas
 1.- dispersión
 2.- histograma
-3.- bigot
-4.- heatmap
+3.- heatmap
+4.- Barras
+5.- circular
 Buscar datos referenciales sobre materiales comparables
+Referencia: 
+Material 1 Fibra de vidrio

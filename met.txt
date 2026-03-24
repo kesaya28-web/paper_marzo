@@ -6,4 +6,9 @@ se realizarán diagramas
 5.- circular
 Buscar datos referenciales sobre materiales comparables
 Referencia: 
+
+Fiber–metal laminates (FMLs) are structural hybrid systems consisting of alternating metallic sheets and fiber-reinforced polymer (FRP) layers, originally developed to overcome the fatigue and damage-tolerance limitations of monolithic metallic structures in aerospace applications. Pioneering work by Vlot established the fundamental concepts of fatigue behavior, crack-growth resistance, and damage-tolerant design in FMLs [1], while Asundi and Choi demonstrated their superior specific strength and fatigue resistance, positioning FMLs as candidates for fuselage and wing structures in next-generation aircraft [2]. Alderliesten advanced the mechanistic understanding of delamination, fatigue-driven damage evolution, and failure interactions in FMLs, providing a robust framework for structural certification [3]. These developments enabled the industrial qualification of GLARE as a fuselage skin material in the Airbus A380, demonstrating the long-term structural viability of FML systems under operational service conditions [4].
+
+
+
 Material 1 Fibra de vidrio

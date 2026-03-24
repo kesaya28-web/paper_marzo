@@ -1,0 +1,6 @@
+se realizarán diagramas
+1.- dispersión
+2.- histograma
+3.- bigot
+4.- heatmap
+Buscar datos referenciales sobre materiales comparables
